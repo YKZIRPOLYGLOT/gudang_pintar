@@ -1,0 +1,135 @@
+
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8fafd">
+  <title>Pendaftaran — Aplikasi Saya</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <section class="login-card" aria-labelledby="page-title">
+
+      <div class="intro">
+        <a class="brand" href="#" aria-label="Beranda Aplikasi Saya">
+          <span class="brand-mark" aria-hidden="true">A</span>
+          <span>Aplikasi Saya</span>
+        </a>
+
+        <div class="intro-copy">
+          <h1 id="page-title">Selamat datang</h1>
+          <p>Lengkapi informasi pendaftaran Anda</p>
+        </div>
+      </div>
+
+      <div class="form-panel">
+
+        <form id="registration-form" novalidate>
+
+          <!-- STEP 1: NAMA DEPAN -->
+          <section id="first-name-step">
+            <h2>Informasi pribadi</h2>
+            <p class="subheading">Masukkan nama depan Anda</p>
+
+            <label class="field" for="first-name">
+              <span>Nama depan</span>
+              <input
+                id="first-name"
+                name="firstName"
+                type="text"
+                autocomplete="given-name"
+                placeholder=" "
+                required
+                autofocus>
+            </label>
+
+            <p class="helper" id="first-name-error" role="alert"></p>
+
+            <p class="guest-copy">
+              Silakan lanjutkan untuk melengkapi informasi pendaftaran.
+            </p>
+
+            <div class="actions">
+              <span></span>
+              <button
+                class="primary-button"
+                type="button"
+                id="next-button">
+                Berikutnya
+              </button>
+            </div>
+          </section>
+
+          <!-- STEP 2: NAMA BELAKANG -->
+          <section id="last-name-step" hidden>
+            <h2>Hampir selesai</h2>
+
+            <button
+              type="button"
+              class="account-chip"
+              id="back-button">
+              <span class="person-icon" aria-hidden="true">●</span>
+              <span id="name-label"></span>
+              <span aria-hidden="true">⌄</span>
+            </button>
+
+            <p class="subheading">
+              Sekarang masukkan nama belakang Anda
+            </p>
+
+            <label class="field" for="last-name">
+              <span>Nama belakang</span>
+              <input
+                id="last-name"
+                name="lastName"
+                type="text"
+                autocomplete="family-name"
+                placeholder=" "
+                required>
+            </label>
+
+            <p class="helper" id="last-name-error" role="alert"></p>
+
+            <div class="actions password-actions">
+              <button
+                class="primary-button"
+                type="submit">
+                Selesaikan pendaftaran
+              </button>
+            </div>
+          </section>
+
+        </form>
+
+        <p class="demo-note">
+          Formulir demonstrasi pendaftaran.
+        </p>
+
+        <p
+          class="status-note"
+          id="status-note"
+          role="status"
+          aria-live="polite">
+        </p>
+
+      </div>
+    </section>
+
+    <footer class="footer">
+      <button class="language-button" type="button">
+        Bahasa Indonesia <span>⌄</span>
+      </button>
+
+      <nav aria-label="Footer">
+        <a href="#">Bantuan</a>
+        <a href="#">Privasi</a>
+        <a href="#">Persyaratan</a>
+      </nav>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
